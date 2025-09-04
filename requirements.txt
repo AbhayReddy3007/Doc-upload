@@ -1,0 +1,24 @@
+# Streamlit frontend
+streamlit==1.29.0
+
+# FastAPI backend
+fastapi==0.104.1
+uvicorn==0.23.2
+
+# HTTP requests
+requests==2.31.0
+
+# Data validation
+pydantic==1.10.13
+
+# PPT generation
+python-pptx==0.6.21
+
+# File handling for FastAPI responses
+aiofiles==23.2.1
+
+# Optional: only needed if you use python-dotenv for environment variables
+python-dotenv==1.0.0
+
+PyMuPDF   # for PDF text extraction (import fitz)
+python-docx
